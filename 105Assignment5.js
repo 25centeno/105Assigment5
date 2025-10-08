@@ -132,7 +132,6 @@ function arrayFunction(){
             if (index === -1){
                 z = 1;
             } else {
-                arrayTable1.splice(index, 1);
                 z = 0;
             };
 
